@@ -1,4 +1,4 @@
-# PITSTOP 🚗🔧
+# PITSTOP 
 
 **Personal In-home Technician Service and Time-Optimised Platform**
 
